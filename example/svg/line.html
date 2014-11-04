@@ -4,19 +4,14 @@
     <script src="/mx_modules/seed-debug.js"></script>
 </head>
 <body>
+<script src="/config.js"></script>
 <script>
     window.process = {
         env: {
 
         }
     };
-    require.config('alias', {
-        react: 'react/react'
-    });
     require.config('packages', {
-        react: {
-            base: '/node_modules/react'
-        },
         svg: {
             base: './'
         }

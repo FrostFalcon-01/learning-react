@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="/bower_components/modulex/build/modulex-debug.js"></script>
+</head>
+<body>
+<script src="/config.js"></script>
+<script>
+    window.process = {
+        env: {
+
+        }
+    };
+    require.config('packages', {
+        test: {
+            base: './'
+        }
+    });
+    require(['test/init']);
+</script>
+</body>
+</html>
