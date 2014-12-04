@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="/node_modules/es5-shim/es5-shim.js?nowrap"></script>
+    <script src="/node_modules/modulex/build/modulex-debug.js?nowrap"></script>
+</head>
+<body>
+<script src="/config.js"></script>
+<script>
+    window.process = {
+        env: {
+
+        }
+    };
+    require.config('packages', {
+        test: {
+            base: './'
+        }
+    });
+    require(['test/init']);
+</script>
+</body>
+</html>
